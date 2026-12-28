@@ -5,6 +5,7 @@ name: Wheels
 on:
   push:
     tags: ["*"]
+    branches: [ci-test]
   pull_request:
     paths: [".github/workflows/wheels.yml", "engine/**", "pyproject.toml", "setup.py", "monetdbe/_cffi/**"]
   workflow_dispatch:
